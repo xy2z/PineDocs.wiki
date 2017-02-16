@@ -1,5 +1,12 @@
 First check if you have the NTS or TS (ZTS) version of PHP installed.
 
+`php -v` should return something like:
+```
+PHP 7.0.15 (cli) (built: Jan 17 2017 13:58:38) ( ZTS )
+Copyright (c) 1997-2017 The PHP Group
+Zend Engine v3.0.0, Copyright (c) 1998-2017 Zend Technologies
+```
+
 
 ## XAMPP (Windows)
 The default php on XAMPP is ZTS.
