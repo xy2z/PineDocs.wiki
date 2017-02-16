@@ -17,3 +17,11 @@ The default php on XAMPP is ZTS.
 1. Copy the `yaml.dll` in to your `xampp/php/` dir.
 1. Add the line `extension=php_yaml.dll` to your `xampp/php/php.ini` file.
 1. Restart apache2
+
+## Ubuntu
+1. `sudo apt-get install libyaml-dev`
+1. Make sure `pecl` is installed. Install it using `sudo apt-get install php-pear`
+1. `sudo apt-get install php7.0-dev`
+1. `sudo pecl install yaml-2.0.0`
+1. You should add `extension=yaml.so` to your `php.ini`
+1. Reload apache2 `sudo service apache2 reload`
