@@ -1,5 +1,3 @@
-# Installing YAML extension for php 7.0
-
 First check if you have the NTS or TS (ZTS) version of PHP installed.
 
 
