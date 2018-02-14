@@ -14,7 +14,7 @@ The default php on XAMPP is ZTS.
 1. Download the latest version that supports PHP7.0 - Right now it's https://pecl.php.net/package/yaml/2.0.0/windows
 1. Download the 7.0 Thread Safe (TS) x86
 1. Copy the `php_yaml.dll` in your `xampp/php/ext/` dir.
-1. Copy the `yaml.dll` in to your `xampp/php/` dir.
+1. Copy the `yaml.dll` in to your `xampp/apache/bin/` dir.
 1. Add the line `extension=php_yaml.dll` to your `xampp/php/php.ini` file.
 1. Restart apache2
 
