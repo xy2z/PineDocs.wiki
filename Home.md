@@ -1,1 +1,1 @@
-Welcome to the PineDocs wiki!
+Welcome to the empty PineDocs wiki!
